@@ -1,0 +1,1096 @@
+{
+ "meta": {
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "cpu": "x86_64",
+  "python": "3.10.12"
+ },
+ "exp": {
+  "E1_granularity_bitwidth": {
+   "dataset": "UCI-Digits (1797x64,10-cls)",
+   "baseline_acc": 0.9733333333333334,
+   "rows": [
+    {
+     "scheme": "per-tensor",
+     "bits": 8,
+     "eff_bits": 8.003,
+     "acc": 0.9733,
+     "wmse": 7.544151082288867e-07,
+     "compress": 4.0
+    },
+    {
+     "scheme": "per-tensor",
+     "bits": 6,
+     "eff_bits": 6.003,
+     "acc": 0.9756,
+     "wmse": 1.219807625592318e-05,
+     "compress": 5.33
+    },
+    {
+     "scheme": "per-tensor",
+     "bits": 4,
+     "eff_bits": 4.003,
+     "acc": 0.9711,
+     "wmse": 0.00025387911416682767,
+     "compress": 7.99
+    },
+    {
+     "scheme": "per-tensor",
+     "bits": 3,
+     "eff_bits": 3.003,
+     "acc": 0.9622,
+     "wmse": 0.0013044878471408442,
+     "compress": 10.66
+    },
+    {
+     "scheme": "per-tensor",
+     "bits": 2,
+     "eff_bits": 2.003,
+     "acc": 0.86,
+     "wmse": 0.014180036754616437,
+     "compress": 15.98
+    },
+    {
+     "scheme": "per-channel",
+     "bits": 8,
+     "eff_bits": 8.19,
+     "acc": 0.9733,
+     "wmse": 5.194057327645095e-07,
+     "compress": 3.91
+    },
+    {
+     "scheme": "per-channel",
+     "bits": 6,
+     "eff_bits": 6.19,
+     "acc": 0.9711,
+     "wmse": 8.531888920524339e-06,
+     "compress": 5.17
+    },
+    {
+     "scheme": "per-channel",
+     "bits": 4,
+     "eff_bits": 4.19,
+     "acc": 0.9733,
+     "wmse": 0.00016593702829363415,
+     "compress": 7.64
+    },
+    {
+     "scheme": "per-channel",
+     "bits": 3,
+     "eff_bits": 3.19,
+     "acc": 0.9711,
+     "wmse": 0.0009071072580640969,
+     "compress": 10.03
+    },
+    {
+     "scheme": "per-channel",
+     "bits": 2,
+     "eff_bits": 2.19,
+     "acc": 0.9311,
+     "wmse": 0.009126921306836821,
+     "compress": 14.61
+    },
+    {
+     "scheme": "group-32",
+     "bits": 8,
+     "eff_bits": 8.5,
+     "acc": 0.9733,
+     "wmse": 4.4809348435556984e-07,
+     "compress": 3.76
+    },
+    {
+     "scheme": "group-32",
+     "bits": 6,
+     "eff_bits": 6.5,
+     "acc": 0.9711,
+     "wmse": 7.481111960434892e-06,
+     "compress": 4.92
+    },
+    {
+     "scheme": "group-32",
+     "bits": 4,
+     "eff_bits": 4.5,
+     "acc": 0.9711,
+     "wmse": 0.00014332312642594921,
+     "compress": 7.11
+    },
+    {
+     "scheme": "group-32",
+     "bits": 3,
+     "eff_bits": 3.5,
+     "acc": 0.9711,
+     "wmse": 0.0007943232643332155,
+     "compress": 9.14
+    },
+    {
+     "scheme": "group-32",
+     "bits": 2,
+     "eff_bits": 2.5,
+     "acc": 0.9444,
+     "wmse": 0.007946839800913007,
+     "compress": 12.8
+    },
+    {
+     "scheme": "group-16",
+     "bits": 8,
+     "eff_bits": 9.0,
+     "acc": 0.9733,
+     "wmse": 3.7278377571805245e-07,
+     "compress": 3.56
+    },
+    {
+     "scheme": "group-16",
+     "bits": 6,
+     "eff_bits": 7.0,
+     "acc": 0.9711,
+     "wmse": 6.1739511049785265e-06,
+     "compress": 4.57
+    },
+    {
+     "scheme": "group-16",
+     "bits": 4,
+     "eff_bits": 5.0,
+     "acc": 0.9711,
+     "wmse": 0.00012542584679592423,
+     "compress": 6.4
+    },
+    {
+     "scheme": "group-16",
+     "bits": 3,
+     "eff_bits": 4.0,
+     "acc": 0.9689,
+     "wmse": 0.0006728791542327172,
+     "compress": 8.0
+    },
+    {
+     "scheme": "group-16",
+     "bits": 2,
+     "eff_bits": 3.0,
+     "acc": 0.9267,
+     "wmse": 0.0067121072697759465,
+     "compress": 10.67
+    }
+   ]
+  },
+  "E2_joint_w_a": {
+   "dataset": "UCI-Digits (1797x64,10-cls)",
+   "baseline_acc": 0.9733333333333334,
+   "rows": [
+    {
+     "w_bits": 8,
+     "a_bits": 8,
+     "eff_w_bits": 8.19,
+     "acc": 0.9733
+    },
+    {
+     "w_bits": 8,
+     "a_bits": 16,
+     "eff_w_bits": 8.19,
+     "acc": 0.9733
+    },
+    {
+     "w_bits": 6,
+     "a_bits": 8,
+     "eff_w_bits": 6.19,
+     "acc": 0.9711
+    },
+    {
+     "w_bits": 4,
+     "a_bits": 8,
+     "eff_w_bits": 4.19,
+     "acc": 0.9733
+    },
+    {
+     "w_bits": 4,
+     "a_bits": 4,
+     "eff_w_bits": 4.19,
+     "acc": 0.9667
+    },
+    {
+     "w_bits": 3,
+     "a_bits": 8,
+     "eff_w_bits": 3.19,
+     "acc": 0.9711
+    },
+    {
+     "w_bits": 4,
+     "a_bits": 16,
+     "eff_w_bits": 4.19,
+     "acc": 0.9733
+    }
+   ]
+  },
+  "E3_pruning": {
+   "dataset": "UCI-Digits (1797x64,10-cls)",
+   "baseline_acc": 0.9733333333333334,
+   "rows": [
+    {
+     "target_sparsity": 0.0,
+     "actual_sparsity": 0.0,
+     "acc": 0.9733,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.1,
+     "actual_sparsity": 0.1,
+     "acc": 0.9711,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.2,
+     "actual_sparsity": 0.2,
+     "acc": 0.9711,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.3,
+     "actual_sparsity": 0.3,
+     "acc": 0.9689,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.4,
+     "actual_sparsity": 0.4,
+     "acc": 0.9511,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.5,
+     "actual_sparsity": 0.5,
+     "acc": 0.94,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.6,
+     "actual_sparsity": 0.6,
+     "acc": 0.9178,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.7,
+     "actual_sparsity": 0.7,
+     "acc": 0.8533,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.8,
+     "actual_sparsity": 0.8,
+     "acc": 0.7244,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.9,
+     "actual_sparsity": 0.9,
+     "acc": 0.3333,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.95,
+     "actual_sparsity": 0.95,
+     "acc": 0.1689,
+     "kind": "magnitude"
+    },
+    {
+     "target_sparsity": 0.5,
+     "actual_sparsity": 0.5,
+     "acc": 0.9289,
+     "kind": "2:4-structured"
+    }
+   ]
+  },
+  "E4_mixed_precision": {
+   "dataset": "UCI-Digits (1797x64,10-cls)",
+   "baseline_acc": 0.9733333333333334,
+   "cand_bits": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "layer_params": [
+    8192,
+    8192,
+    640
+   ],
+   "sensitivity": [
+    {
+     "2": 0.9578,
+     "3": 0.9733,
+     "4": 0.9733,
+     "6": 0.9711,
+     "8": 0.9733
+    },
+    {
+     "2": 0.9711,
+     "3": 0.9711,
+     "4": 0.9733,
+     "6": 0.9733,
+     "8": 0.9733
+    },
+    {
+     "2": 0.9578,
+     "3": 0.9689,
+     "4": 0.9689,
+     "6": 0.9711,
+     "8": 0.9733
+    }
+   ],
+   "uniform": [
+    {
+     "avg_bits": 2,
+     "acc": 0.9311
+    },
+    {
+     "avg_bits": 3,
+     "acc": 0.9711
+    },
+    {
+     "avg_bits": 4,
+     "acc": 0.9733
+    },
+    {
+     "avg_bits": 6,
+     "acc": 0.9711
+    },
+    {
+     "avg_bits": 8,
+     "acc": 0.9733
+    }
+   ],
+   "pareto": [
+    {
+     "avg_bits": 2.0,
+     "acc": 0.9311,
+     "bits": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "avg_bits": 2.0,
+     "acc": 0.9311,
+     "bits": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "avg_bits": 2.0,
+     "acc": 0.9311,
+     "bits": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "avg_bits": 2.038,
+     "acc": 0.9467,
+     "bits": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "avg_bits": 2.075,
+     "acc": 0.9489,
+     "bits": [
+      2,
+      2,
+      4
+     ]
+    },
+    {
+     "avg_bits": 2.481,
+     "acc": 0.9578,
+     "bits": [
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "avg_bits": 2.519,
+     "acc": 0.9689,
+     "bits": [
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "avg_bits": 3.0,
+     "acc": 0.9711,
+     "bits": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "avg_bits": 3.0,
+     "acc": 0.9711,
+     "bits": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "avg_bits": 3.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 3.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 3.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 3.594,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 4.075,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 4.075,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 4.075,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 4.556,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      6
+     ]
+    },
+    {
+     "avg_bits": 4.632,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 4.632,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 4.632,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 4.632,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 4.632,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 4.962,
+     "acc": 0.9733,
+     "bits": [
+      6,
+      4,
+      4
+     ]
+    },
+    {
+     "avg_bits": 5.038,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      6,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.038,
+     "acc": 0.9733,
+     "bits": [
+      6,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.113,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 5.113,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 5.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.519,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 5.594,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 5.594,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 5.594,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 5.594,
+     "acc": 0.9733,
+     "bits": [
+      3,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.0,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      4,
+      6
+     ]
+    },
+    {
+     "avg_bits": 6.075,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 6.075,
+     "acc": 0.9733,
+     "bits": [
+      4,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 6.075,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      4,
+      8
+     ]
+    },
+    {
+     "avg_bits": 7.038,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 7.038,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      6,
+      8
+     ]
+    },
+    {
+     "avg_bits": 8.0,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      8,
+      8
+     ]
+    },
+    {
+     "avg_bits": 8.0,
+     "acc": 0.9733,
+     "bits": [
+      8,
+      8,
+      8
+     ]
+    }
+   ],
+   "matched": [
+    {
+     "budget_avg_bits": 2.1,
+     "uniform_bits": 2,
+     "uniform_avg_bits": 2.0,
+     "uniform_acc": 0.9311,
+     "search_best_acc": 0.9489,
+     "search_best_bits": [
+      2,
+      2,
+      4
+     ],
+     "search_best_avg_bits": 2.075,
+     "gain_pts": 1.78
+    },
+    {
+     "budget_avg_bits": 2.5,
+     "uniform_bits": 2,
+     "uniform_avg_bits": 2.0,
+     "uniform_acc": 0.9311,
+     "search_best_acc": 0.9578,
+     "search_best_bits": [
+      3,
+      2,
+      2
+     ],
+     "search_best_avg_bits": 2.481,
+     "gain_pts": 2.67
+    },
+    {
+     "budget_avg_bits": 3.0,
+     "uniform_bits": 3,
+     "uniform_avg_bits": 3.0,
+     "uniform_acc": 0.9711,
+     "search_best_acc": 0.9711,
+     "search_best_bits": [
+      3,
+      3,
+      3
+     ],
+     "search_best_avg_bits": 3.0,
+     "gain_pts": 0.0
+    },
+    {
+     "budget_avg_bits": 3.5,
+     "uniform_bits": 3,
+     "uniform_avg_bits": 3.0,
+     "uniform_acc": 0.9711,
+     "search_best_acc": 0.9711,
+     "search_best_bits": [
+      3,
+      3,
+      3
+     ],
+     "search_best_avg_bits": 3.0,
+     "gain_pts": 0.0
+    }
+   ]
+  },
+  "E5_latency_memory": {
+   "matmul": [
+    {
+     "size": 256,
+     "dense_ms": 1.397,
+     "gflops": 24.02,
+     "sparse_90_ms": 0.588,
+     "speedup_90": 2.37,
+     "sparse_95_ms": 0.364,
+     "speedup_95": 3.84,
+     "sparse_99_ms": 0.091,
+     "speedup_99": 15.41
+    },
+    {
+     "size": 512,
+     "dense_ms": 9.057,
+     "gflops": 29.64,
+     "sparse_90_ms": 5.701,
+     "speedup_90": 1.59,
+     "sparse_95_ms": 3.454,
+     "speedup_95": 2.62,
+     "sparse_99_ms": 0.977,
+     "speedup_99": 9.27
+    },
+    {
+     "size": 1024,
+     "dense_ms": 59.689,
+     "gflops": 35.98,
+     "sparse_90_ms": 72.932,
+     "speedup_90": 0.82,
+     "sparse_95_ms": 34.043,
+     "speedup_95": 1.75,
+     "sparse_99_ms": 8.172,
+     "speedup_99": 7.3
+    }
+   ],
+   "weight_mem_KB_by_bits": {
+    "32-bit": 66.5,
+    "16-bit": 33.25,
+    "8-bit": 16.62,
+    "4-bit": 8.31,
+    "3-bit": 6.23,
+    "2-bit": 4.16
+   },
+   "n_weights": 17024
+  },
+  "E6_attention_roofline": {
+   "d": 64,
+   "on_chip_bytes": 102400,
+   "rows": [
+    {
+     "N": 1024,
+     "d": 64,
+     "flops": 268435456,
+     "bytes_standard": 2490368,
+     "bytes_flash": 394526,
+     "AI_standard": 107.79,
+     "AI_flash": 680.4,
+     "traffic_reduction": 6.31
+    },
+    {
+     "N": 4096,
+     "d": 64,
+     "flops": 4294967296,
+     "bytes_standard": 35127296,
+     "bytes_flash": 1593835,
+     "AI_standard": 122.27,
+     "AI_flash": 2694.74,
+     "traffic_reduction": 22.04
+    },
+    {
+     "N": 16384,
+     "d": 64,
+     "flops": 68719476736,
+     "bytes_standard": 543162368,
+     "bytes_flash": 6627000,
+     "AI_standard": 126.52,
+     "AI_flash": 10369.62,
+     "traffic_reduction": 81.96
+    },
+    {
+     "N": 65536,
+     "d": 64,
+     "flops": 1099511627776,
+     "bytes_standard": 8615100416,
+     "bytes_flash": 30534533,
+     "AI_standard": 127.63,
+     "AI_flash": 36008.79,
+     "traffic_reduction": 282.14
+    }
+   ]
+  },
+  "E7_cross_dataset": {
+   "rows": [
+    {
+     "dataset": "UCI-Digits (1797x64,10-cls)",
+     "baseline": 0.9733,
+     "n_params": 17024,
+     "W8": 0.9733,
+     "W4": 0.9733,
+     "W3": 0.9711,
+     "W2": 0.9311,
+     "prune50": 0.94,
+     "prune70": 0.8533,
+     "sparse_2of4": 0.9289
+    },
+    {
+     "dataset": "UCI-BreastCancer (569x30,2-cls)",
+     "baseline": 0.965,
+     "n_params": 1488,
+     "W8": 0.965,
+     "W4": 0.965,
+     "W3": 0.965,
+     "W2": 0.972,
+     "prune50": 0.965,
+     "prune70": 0.9091,
+     "sparse_2of4": 0.958
+    }
+   ]
+  }
+ },
+ "datasets": {
+  "UCI-Digits (1797x64,10-cls)": {
+   "baseline_acc": 0.9733333333333334,
+   "forward_match": 1.0,
+   "n_params": 17024,
+   "layers": [
+    [
+     64,
+     128
+    ],
+    [
+     128,
+     64
+    ],
+    [
+     64,
+     10
+    ]
+   ]
+  },
+  "UCI-BreastCancer (569x30,2-cls)": {
+   "baseline_acc": 0.965034965034965,
+   "forward_match": 1.0,
+   "n_params": 1488,
+   "layers": [
+    [
+     30,
+     32
+    ],
+    [
+     32,
+     16
+    ],
+    [
+     16,
+     1
+    ]
+   ]
+  }
+ }
+}
